@@ -1,45 +1,42 @@
-# Hi, I'm amxqn 👋
+# Hi, I'm amxqn
 
-**First-Year Cybersecurity Student** passionate about defensive security, network fundamentals, and building practical Python tools to solve real-world security problems.
+I'm a first-year cybersecurity student focused on defensive security, networking fundamentals, and writing practical Python tools to learn how real-world security workflows operate.
 
-🎯 **Goal:** Landing an entry-level internship or junior role in Cybersecurity, SOC Analysis, or IT Security.
+Right now, I'm working toward an internship or entry-level role in cybersecurity, SOC analysis, or IT security.
 
 ---
 
-### 🛠️ Skills & Technologies
+### Skills & Tools
 - **Languages:** Python, HTML, Bash, PowerShell
-- **Security Concepts:** Log Analysis, File Integrity Monitoring, Password Auditing, Network Reconnaissance, Secure Web Basics
-- **Tools & Platforms:** Git, GitHub, Linux (CLI), Wireshark, Nmap
-- **Currently Learning:** Networking (TCP/IP, DNS, HTTP), SIEM Fundamentals, CompTIA Security+ Topics
+- **Focus Areas:** Log analysis, file integrity monitoring, password auditing, network fundamentals
+- **Tools:** Git, GitHub, Linux CLI, Wireshark, Nmap
+- **Currently Learning:** TCP/IP, DNS, HTTP, SIEM basics, CompTIA Security+ topics
 
 ---
 
-### 📌 Featured Projects
+### Projects
 
 | Project | Description | Tech |
 | --- | --- | --- |
-| [**secops-dashboard**](https://github.com/amxqn/secops-dashboard) | **Flagship:** Unified dark-mode web dashboard integrating log threat analysis, password auditing, port scanning, and file integrity monitoring. | Python, HTML/JS |
-| [**password-strength-auditor**](https://github.com/amxqn/password-strength-auditor) | CLI tool that evaluates password entropy, detects weak patterns, estimates crack time, and generates secure passphrases. | Python |
-| [**log-threat-analyzer**](https://github.com/amxqn/log-threat-analyzer) | Auth log parser that detects SSH brute-force attacks, flags suspicious IPs, and exports JSON/CSV incident reports. | Python |
-| [**port-scanner-banner-grabber**](https://github.com/amxqn/port-scanner-banner-grabber) | Multi-threaded TCP port scanner with service banner grabbing and risky-port flagging (for authorized lab use). | Python |
-| [**file-integrity-monitor**](https://github.com/amxqn/file-integrity-monitor) | Blue-team SHA-256 baseline & monitoring tool that detects added, modified, and deleted files. | Python |
+| [**secops-dashboard**](https://github.com/amxqn/secops-dashboard) | Local dark-mode web dashboard tying together log analysis, password auditing, port scanning, and file integrity checks. | Python, HTML/JS |
+| [**password-strength-auditor**](https://github.com/amxqn/password-strength-auditor) | CLI tool that checks password entropy, flags weak patterns, estimates crack time, and generates passphrases. | Python |
+| [**log-threat-analyzer**](https://github.com/amxqn/log-threat-analyzer) | Auth log parser that spots SSH brute-force attempts, highlights suspicious IPs, and exports JSON/CSV reports. | Python |
+| [**port-scanner-banner-grabber**](https://github.com/amxqn/port-scanner-banner-grabber) | Multi-threaded TCP port scanner with banner grabbing and risky-port checks for authorized lab use. | Python |
+| [**file-integrity-monitor**](https://github.com/amxqn/file-integrity-monitor) | SHA-256 baseline and check tool for detecting added, modified, or deleted files. | Python |
 | [**dedsec_assistant**](https://github.com/amxqn/dedsec_assistant) | Personal Python assistant project exploring automation and scripting. | Python |
-| [**secure-business-website**](https://github.com/amxqn/secure-business-website) | Front-end web project focused on clean structure and security-conscious design. | HTML |
+| [**secure-business-website**](https://github.com/amxqn/secure-business-website) | Front-end website project built with clean HTML structure. | HTML |
 
 ---
 
-### 📚 Current Learning Roadmap
-- [x] Build foundational Python security automation scripts
-- [x] Learn Git workflows, clean documentation, and unit testing
-- [ ] Practice home lab networking & packet analysis with Wireshark
-- [ ] Work through TryHackMe / Hack The Box beginner paths
-- [ ] Prepare for CompTIA Network+ / Security+
+### What I'm Working On
+- [x] Build foundational Python security tools with zero external dependencies
+- [x] Practice Git workflows, unit testing, and clear documentation
+- [ ] Spend more time with Wireshark and home lab networking
+- [ ] Work through TryHackMe and Hack The Box beginner paths
+- [ ] Study for CompTIA Network+ / Security+
 
 ---
 
-### 📫 Connect With Me
+### Contact
 - **GitHub:** [github.com/amxqn](https://github.com/amxqn)
-- **LinkedIn:** *(Add your LinkedIn URL here)*
 - **Email:** mhdaminka@gmail.com
-
-> *"Defense in depth starts with understanding the fundamentals."*
