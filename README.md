@@ -18,6 +18,7 @@
 
 | Project | Description | Tech |
 | --- | --- | --- |
+| [**secops-dashboard**](https://github.com/amxqn/secops-dashboard) | **Flagship:** Unified dark-mode web dashboard integrating log threat analysis, password auditing, port scanning, and file integrity monitoring. | Python, HTML/JS |
 | [**password-strength-auditor**](https://github.com/amxqn/password-strength-auditor) | CLI tool that evaluates password entropy, detects weak patterns, estimates crack time, and generates secure passphrases. | Python |
 | [**log-threat-analyzer**](https://github.com/amxqn/log-threat-analyzer) | Auth log parser that detects SSH brute-force attacks, flags suspicious IPs, and exports JSON/CSV incident reports. | Python |
 | [**port-scanner-banner-grabber**](https://github.com/amxqn/port-scanner-banner-grabber) | Multi-threaded TCP port scanner with service banner grabbing and risky-port flagging (for authorized lab use). | Python |
