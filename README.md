@@ -10,7 +10,7 @@ Right now, I'm working toward an internship or entry-level role in cybersecurity
 - **Languages:** Python, HTML, Bash, PowerShell
 - **Focus Areas:** Log analysis, file integrity monitoring, password auditing, network fundamentals
 - **Tools:** Git, GitHub, Linux CLI, Wireshark, Nmap
-- **Currently Learning:** TCP/IP, DNS, HTTP, SIEM basics, CompTIA Security+ topics
+- **Currently Learning:** TCP/IP, DNS, HTTP, SIEM basics, Linux administration
 
 ---
 
@@ -29,11 +29,10 @@ Right now, I'm working toward an internship or entry-level role in cybersecurity
 ---
 
 ### What I'm Working On
-- [x] Build foundational Python security tools with zero external dependencies
+- [x] Build foundational Python security tools
 - [x] Practice Git workflows, unit testing, and clear documentation
 - [ ] Spend more time with Wireshark and home lab networking
 - [ ] Work through TryHackMe and Hack The Box beginner paths
-- [ ] Study for CompTIA Network+ / Security+
 
 ---
 
